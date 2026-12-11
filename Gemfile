@@ -13,4 +13,5 @@ group :jekyll_plugins do
 end
 
 gem "webrick", "~> 1.8"
+gem "bigdecimal" # Required by liquid 4.x on Ruby 3.4+
 gem "faraday-retry"
